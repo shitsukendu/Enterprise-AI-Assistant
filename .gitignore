@@ -1,0 +1,24 @@
+# Environment variables
+.env
+
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+uploads/
+
+# Virtual Environment
+venv313/
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage files
+.coverage
+htmlcov/
+
+# Log files
+*.log
