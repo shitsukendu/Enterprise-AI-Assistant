@@ -227,6 +227,12 @@ st.markdown(
         color: var(--text) !important;
     }
 
+    /* Reduce Top White Space */
+
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 1.5rem !important;
+    }
+
     .stApp p,
     .stApp label,
     .stApp span,
